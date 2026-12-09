@@ -16,54 +16,86 @@ img5.jpg,자이언트 판다,"giant panda, panda, panda bear, coon bear, Ailurop
 
 
 #상세 출력 코드
+--result
 {
-  "img1.jpg": {
-    "label": [
-      "goldfish, Carassius auratus",
-      "rock beauty, Holocanthus tricolor",
-      "eft",
-      "diaper, nappy, napkin",
-      "axolotl, mud puppy, Ambystoma mexicanum"
-    ],
-    "prob": [0.8660564423, 0.0020759066, 0.0020453448, 0.0019168425, 0.0018756273]
-  },
-  "img2.jpg": {
-    "label": [
-      "black swan, Cygnus atratus",
-      "ostrich, Struthio camelus",
-      "goose",
-      "flamingo",
-      "caldron, cauldron"
-    ],
-    "prob": [0.8975908756, 0.0024953785, 0.001855933, 0.0009429466, 0.0008820024]
-  },
-  "img3.jpg": {
-    "label": [
-      "golden retriever",
-      "Labrador retriever",
-      "Tibetan mastiff",
-      "kuvasz",
-      "Saint Bernard, St Bernard"
-    ],
-    "prob": [0.872254014, 0.0408600494, 0.0070378832, 0.003876758, 0.003449162]
-  },
-  "img4.jpg": {
-    "label": [
-      "tiger, Panthera tigris",
-      "tiger cat",
-      "jaguar, panther, Panthera onca, Felis onca",
-      "lynx, catamount",
-      "zebra"
-    ],
-    "prob": [0.7957599759, 0.0734070316, 0.007599703, 0.0054096733, 0.0011913938]
-  },
-  "img5.jpg": {
-    "label": [
-      "giant panda, panda, panda bear, coon bear, Ailuropoda melanoleuca",
-      "Eskimo dog, husky",
-      "indri, indris, Indri indri, Indri brevicaudatus",
-      "soccer ball",
-      "lesser panda, red panda, panda, bear cat, cat bear, Ailurus fulgens"
-    ]
-  }
+    "img1.jpg":{
+        "label":[
+            "goldfish, Carassius auratus",
+            "rock beauty, Holocanthus tricolor",
+            "eft",
+            "diaper, nappy, napkin",
+            "axolotl, mud puppy, Ambystoma mexicanum"
+        ],
+        "prob":[
+            0.8660564423,
+            0.0020759066,
+            0.0020453448,
+            0.0019168425,
+            0.0018756273
+        ]
+    },
+    "img2.jpg":{
+        "label":[
+            "black swan, Cygnus atratus",
+            "ostrich, Struthio camelus",
+            "goose",
+            "flamingo",
+            "caldron, cauldron"
+        ],
+        "prob":[
+            0.8975908756,
+            0.0024953785,
+            0.001855933,
+            0.0009429466,
+            0.0008820024
+        ]
+    },
+    "img3.jpg":{
+        "label":[
+            "golden retriever",
+            "Labrador retriever",
+            "Tibetan mastiff",
+            "kuvasz",
+            "Saint Bernard, St Bernard"
+        ],
+        "prob":[
+            0.872254014,
+            0.0408600494,
+            0.0070378832,
+            0.003876758,
+            0.003449162
+        ]
+    },
+    "img4.jpg":{
+        "label":[
+            "tiger, Panthera tigris",
+            "tiger cat",
+            "jaguar, panther, Panthera onca, Felis onca",
+            "lynx, catamount",
+            "zebra"
+        ],
+        "prob":[
+            0.7957599759,
+            0.0734070316,
+            0.007599703,
+            0.0054096733,
+            0.0011913938
+        ]
+    },
+    "img5.jpg":{
+        "label":[
+            "giant panda, panda, panda bear, coon bear, Ailuropoda melanoleuca",
+            "Eskimo dog, husky",
+            "indri, indris, Indri indri, Indri brevicaudatus",
+            "soccer ball",
+            "lesser panda, red panda, panda, bear cat, cat bear, Ailurus fulgens"
+        ],
+        "prob":[
+            0.9296147227,
+            0.0015786818,
+            0.0014219781,
+            0.001276564,
+            0.0011591422
+        ]
+    }
 }
